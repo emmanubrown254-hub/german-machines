@@ -1,0 +1,1409 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deutsche Motoren | Complete Guide to German Cars</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for clean automotive & UI icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#040914',
+                            900: '#081226',
+                            800: '#0F2142',
+                            700: '#173263',
+                        },
+                        electric: {
+                            400: '#38BDF8',
+                            500: '#0EA5E9',
+                            600: '#0284C7',
+                        },
+                        royal: {
+                            500: '#2563EB',
+                            600: '#1D4ED8',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom sleek blue scrollbar & subtle glassmorphism */
+        body {
+            background-color: #040914;
+            color: #F8FAFC;
+        }
+        .glass-panel {
+            background: rgba(15, 33, 66, 0.55);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(56, 189, 248, 0.16);
+        }
+        .glass-card {
+            background: linear-gradient(145deg, rgba(15, 33, 66, 0.7) 0%, rgba(8, 18, 38, 0.88) 100%);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(56, 189, 248, 0.14);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(56, 189, 248, 0.45);
+            transform: translateY(-4px);
+            box-shadow: 0 18px 36px -12px rgba(14, 165, 233, 0.22);
+        }
+        .hero-grid {
+            background-image: 
+                linear-gradient(to right, rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(56, 189, 248, 0.06) 1px, transparent 1px);
+            background-size: 44px 44px;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #040914;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #173263;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0EA5E9;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-electric-500 selection:text-white overflow-x-hidden">
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-40 glass-panel border-b border-sky-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-royal-500 to-electric-400 flex items-center justify-center shadow-lg shadow-sky-500/25 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-gauge-high text-white text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-white">DEUTSCHE<span class="text-electric-400">MOTOREN</span></span>
+                        <p class="text-[11px] text-sky-300/75 tracking-widest uppercase hidden sm:block">German Automotive Encyclopedia</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                    <a href="#brands" class="hover:text-electric-400 transition-colors">Brands & Lineup</a>
+                    <a href="#models" class="hover:text-electric-400 transition-colors">Models & Pricing</a>
+                    <a href="#economics" class="hover:text-electric-400 transition-colors">Why The Price?</a>
+                    <a href="#compare" class="hover:text-electric-400 transition-colors">Compare Cars</a>
+                </nav>
+
+                <!-- Quick Action Button -->
+                <div class="flex items-center gap-3">
+                    <a href="#compare" class="px-4 py-2 rounded-xl bg-royal-600 hover:bg-electric-500 text-white text-xs sm:text-sm font-semibold transition-all shadow-md shadow-blue-600/30 flex items-center gap-2">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                        <span>Compare</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden hero-grid pt-14 pb-20 sm:pt-20 sm:pb-28 border-b border-sky-500/15">
+        <!-- Decorative Blue Glows -->
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-royal-600/25 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-1/2 -right-24 w-96 h-96 bg-electric-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/10 border border-sky-400/30 text-electric-400 text-xs font-semibold tracking-wide uppercase mb-6">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>Autobahn-Tested Engineering & Market Analysis</span>
+                </div>
+                <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12] mb-6">
+                    Every Major <span class="text-transparent bg-clip-text bg-gradient-to-r from-electric-400 via-sky-300 to-royal-500">German Car Brand</span> Explored in Detail.
+                </h1>
+                <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-8 max-w-2xl">
+                    From accessible everyday hatchbacks like the Volkswagen Golf to bespoke V12 Maybach limousines and track-bred Porsche 911s—discover realistic pricing, <strong>why German cars cost what they do</strong>, and their true ownership advantages and disadvantages.
+                </p>
+                <div class="flex flex-wrap items-center gap-4">
+                    <a href="#models" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-royal-600 to-electric-500 hover:from-royal-500 hover:to-electric-400 text-white font-semibold text-sm sm:text-base shadow-lg shadow-sky-500/25 transition-all flex items-center gap-2">
+                        <span>Explore All Models</span>
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                    <a href="#economics" class="px-6 py-3.5 rounded-xl glass-panel hover:bg-navy-800/80 text-sky-200 font-semibold text-sm sm:text-base transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-tags text-electric-400"></i>
+                        <span>Why Are They Priced Higher?</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Key Automotive Metrics Strip -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-14">
+                <div class="glass-panel rounded-2xl p-5">
+                    <p class="text-xs uppercase tracking-wider text-sky-300/70 font-semibold">Manufacturers Covered</p>
+                    <p class="font-display text-2xl sm:text-3xl font-extrabold text-white mt-1">9 Iconic Brands</p>
+                    <p class="text-xs text-slate-400 mt-1">BMW, Mercedes, Porsche, Audi, VW & more</p>
+                </div>
+                <div class="glass-panel rounded-2xl p-5">
+                    <p class="text-xs uppercase tracking-wider text-sky-300/70 font-semibold">Price Spectrum</p>
+                    <p class="font-display text-2xl sm:text-3xl font-extrabold text-electric-400 mt-1">$24k – $240k+</p>
+                    <p class="text-xs text-slate-400 mt-1">City compacts to flagship V12 luxury</p>
+                </div>
+                <div class="glass-panel rounded-2xl p-5">
+                    <p class="text-xs uppercase tracking-wider text-sky-300/70 font-semibold">Core DNA</p>
+                    <p class="font-display text-2xl sm:text-3xl font-extrabold text-white mt-1">155+ MPH</p>
+                    <p class="text-xs text-slate-400 mt-1">Engineered for unrestricted Autobahn stability</p>
+                </div>
+                <div class="glass-panel rounded-2xl p-5">
+                    <p class="text-xs uppercase tracking-wider text-sky-300/70 font-semibold">Ownership Reality</p>
+                    <p class="font-display text-2xl sm:text-3xl font-extrabold text-sky-300 mt-1">Pros & Cons</p>
+                    <p class="text-xs text-slate-400 mt-1">Unmatched dynamics vs. complex upkeep</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 1: German Manufacturers Directory -->
+    <section id="brands" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+            <div>
+                <span class="text-electric-400 font-semibold text-xs uppercase tracking-widest">The Big Players & Specialists</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-1">German Car Manufacturers</h2>
+                <p class="text-slate-400 text-sm sm:text-base mt-2 max-w-2xl">
+                    Click any manufacturer below to inspect its heritage, price positioning, why its vehicles command their price tags, and brand-level strengths and drawbacks.
+                </p>
+            </div>
+            <button onclick="resetFilters()" class="self-start md:self-auto px-4 py-2 rounded-xl bg-navy-800 hover:bg-navy-700 border border-sky-500/25 text-xs font-semibold text-sky-300 transition-colors">
+                <i class="fa-solid fa-rotate-left mr-1.5"></i> Show All Brands
+            </button>
+        </div>
+
+        <!-- Brand Cards Grid -->
+        <div id="brands-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Populated dynamically via JS -->
+        </div>
+    </section>
+
+    <!-- Section 2: Interactive Model Explorer (Prices, Why, Pros & Cons) -->
+    <section id="models" class="py-16 sm:py-24 bg-navy-900/60 border-y border-sky-500/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10">
+                <span class="text-electric-400 font-semibold text-xs uppercase tracking-widest">Model-by-Model Breakdown</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-1">Explore Flagship & Popular German Models</h2>
+                <p class="text-slate-400 text-sm sm:text-base mt-2 max-w-3xl">
+                    Filter by category, manufacturer, or search directly. Every vehicle includes estimated USD pricing, an honest explanation of <strong>why it costs that much</strong>, and detailed <strong>advantages & disadvantages</strong>.
+                </p>
+            </div>
+
+            <!-- Filter & Search Controls -->
+            <div class="glass-panel rounded-2xl p-4 sm:p-5 mb-8 flex flex-col lg:flex-row gap-4 items-stretch lg:items-center justify-between">
+                <!-- Category Pills -->
+                <div class="flex flex-wrap gap-2" id="category-filters">
+                    <button data-cat="All" class="cat-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-electric-500 text-white shadow-md shadow-sky-500/25 transition-all">All Models</button>
+                    <button data-cat="Luxury" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy-800/90 text-slate-300 hover:text-white border border-sky-500/20 transition-all">Luxury & Flagship</button>
+                    <button data-cat="Performance" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy-800/90 text-slate-300 hover:text-white border border-sky-500/20 transition-all">Performance & Sports</button>
+                    <button data-cat="Mainstream" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy-800/90 text-slate-300 hover:text-white border border-sky-500/20 transition-all">Everyday & Practical</button>
+                    <button data-cat="Electric" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy-800/90 text-slate-300 hover:text-white border border-sky-500/20 transition-all">Electric (EV)</button>
+                </div>
+
+                <!-- Brand Select & Search -->
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <select id="brand-select" class="px-4 py-2.5 rounded-xl bg-navy-950 border border-sky-500/30 text-sm text-white focus:outline-none focus:border-electric-400">
+                        <option value="All">All Manufacturers</option>
+                    </select>
+
+                    <div class="relative">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+                        <input type="text" id="model-search" placeholder="Search 911, M3, Golf, S-Class..." class="w-full sm:w-64 pl-10 pr-4 py-2.5 rounded-xl bg-navy-950 border border-sky-500/30 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-electric-400">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Active Filter Status Bar -->
+            <div class="flex items-center justify-between mb-6 text-xs sm:text-sm text-slate-400">
+                <span id="results-count">Showing all models</span>
+                <span class="text-sky-300/80"><i class="fa-solid fa-circle-info mr-1 text-electric-400"></i> Click any card for full specs & ownership deep-dive</span>
+            </div>
+
+            <!-- Models Grid -->
+            <div id="models-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Why German Cars Cost More & Overall Pros/Cons -->
+    <section id="economics" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+            <span class="text-electric-400 font-semibold text-xs uppercase tracking-widest">Automotive Economics & Engineering</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2">Why Do German Cars Cost More—And Are They Worth It?</h2>
+            <p class="text-slate-400 text-sm sm:text-base mt-3">
+                Understanding the engineering philosophy, labor economics, and mechanical trade-offs behind Germany's automotive dominance.
+            </p>
+        </div>
+
+        <!-- 4 Pillars of German Pricing -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-14">
+            <div class="glass-card rounded-2xl p-6">
+                <div class="w-12 h-12 rounded-xl bg-royal-600/30 border border-electric-400/30 flex items-center justify-center text-electric-400 text-xl mb-4">
+                    <i class="fa-solid fa-road"></i>
+                </div>
+                <h3 class="font-display font-bold text-lg text-white mb-2">1. Autobahn Over-Engineering</h3>
+                <p class="text-sm text-slate-300 leading-relaxed">
+                    Because parts of the German Autobahn have no speed limits, chassis rigidity, multi-link suspensions, brake cooling, and high-speed aerodynamics must safely endure sustained 130–180 mph cruising—far above global norms.
+                </p>
+            </div>
+
+            <div class="glass-card rounded-2xl p-6">
+                <div class="w-12 h-12 rounded-xl bg-royal-600/30 border border-electric-400/30 flex items-center justify-center text-electric-400 text-xl mb-4">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+                <h3 class="font-display font-bold text-lg text-white mb-2">2. Massive R&D Investment</h3>
+                <p class="text-sm text-slate-300 leading-relaxed">
+                    German automakers pioneer technologies—from ABS and dual-clutch transmissions to adaptive matrix LEDs and 800V EV architectures—years before mainstream rivals adopt them, passing R&D costs into initial MSRP.
+                </p>
+            </div>
+
+            <div class="glass-card rounded-2xl p-6">
+                <div class="w-12 h-12 rounded-xl bg-royal-600/30 border border-electric-400/30 flex items-center justify-center text-electric-400 text-xl mb-4">
+                    <i class="fa-solid fa-gem"></i>
+                </div>
+                <h3 class="font-display font-bold text-lg text-white mb-2">3. Tactile Cabin Materials</h3>
+                <p class="text-sm text-slate-300 leading-relaxed">
+                    Acoustic laminated glass, real open-pore wood, milled aluminum switchgear, heavy door-closing acoustics, and multi-stage sound deadening add significant material weight and manufacturing cost.
+                </p>
+            </div>
+
+            <div class="glass-card rounded-2xl p-6">
+                <div class="w-12 h-12 rounded-xl bg-royal-600/30 border border-electric-400/30 flex items-center justify-center text-electric-400 text-xl mb-4">
+                    <i class="fa-solid fa-industry"></i>
+                </div>
+                <h3 class="font-display font-bold text-lg text-white mb-2">4. High Labor & Strict Standards</h3>
+                <p class="text-sm text-slate-300 leading-relaxed">
+                    Germany's unionized engineering workforce (IG Metall), strict EU emissions/safety regulations, and tight panel-gap tolerances elevate production costs per vehicle compared to mass-market Asian or American plants.
+                </p>
+            </div>
+        </div>
+
+        <!-- Master Advantages vs Disadvantages Comparison Panel -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Overall Advantages -->
+            <div class="rounded-3xl bg-gradient-to-b from-sky-950/70 to-navy-900/90 border border-electric-400/30 p-6 sm:p-8 shadow-xl">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-400/40 flex items-center justify-center text-emerald-400">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-display text-xl sm:text-2xl font-bold text-white">Overall Advantages of German Cars</h3>
+                        <p class="text-xs text-sky-300">Why enthusiasts and executives swear by them</p>
+                    </div>
+                </div>
+                <ul class="space-y-4 text-sm sm:text-base text-slate-200">
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-check text-electric-400 mt-1"></i>
+                        <div><strong class="text-white">Benchmark Driving Dynamics:</strong> Precise steering feedback, planted high-speed stability, and balanced weight distribution even in SUVs and sedans.</div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-check text-electric-400 mt-1"></i>
+                        <div><strong class="text-white">Superior Build Solidity & Safety:</strong> High-strength steel/aluminum cages, vault-like cabin quietness, and top-tier crash protection.</div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-check text-electric-400 mt-1"></i>
+                        <div><strong class="text-white">Powertrain Efficiency & Torque:</strong> Turbocharged engines and rapid-shifting dual-clutch/ZF gearboxes deliver effortless passing power with strong highway MPG.</div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-check text-electric-400 mt-1"></i>
+                        <div><strong class="text-white">Prestige & Customization:</strong> Deep configurability allowing buyers to tailor suspension, interior leather, audio, and performance packages.</div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Overall Disadvantages -->
+            <div class="rounded-3xl bg-gradient-to-b from-navy-800/80 to-navy-950/95 border border-rose-500/25 p-6 sm:p-8 shadow-xl">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-10 h-10 rounded-full bg-rose-500/20 border border-rose-400/40 flex items-center justify-center text-rose-400">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-display text-xl sm:text-2xl font-bold text-white">Overall Disadvantages of German Cars</h3>
+                        <p class="text-xs text-rose-300/80">What buyers must budget and prepare for</p>
+                    </div>
+                </div>
+                <ul class="space-y-4 text-sm sm:text-base text-slate-200">
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-xmark text-rose-400 mt-1"></i>
+                        <div><strong class="text-white">Expensive Maintenance & Parts:</strong> Complex multi-link suspensions, specialized synthetic fluids, and tightly packaged engine bays increase labor hours and part bills.</div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-xmark text-rose-400 mt-1"></i>
+                        <div><strong class="text-white">Steep Depreciation (Luxury Models):</strong> Flagship sedans (7 Series, S-Class, A8) can lose 45–55% of their value within 4 years due to out-of-warranty repair fears.</div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-xmark text-rose-400 mt-1"></i>
+                        <div><strong class="text-white">Costly Optional Extras:</strong> Base prices look competitive, but essential driver-assistance, leather, and tech features often add $8,000–$20,000+ in packages.</div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-xmark text-rose-400 mt-1"></i>
+                        <div><strong class="text-white">Strict Service Tolerance:</strong> Unlike forgiving Japanese cars, German engines punish skipped oil changes or delayed cooling-system maintenance.</div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Side-by-Side Model Comparison Tool -->
+    <section id="compare" class="py-16 sm:py-24 bg-navy-900/70 border-t border-sky-500/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10">
+                <span class="text-electric-400 font-semibold text-xs uppercase tracking-widest">Head-to-Head Analysis</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-1">Compare Two German Cars Side-by-Side</h2>
+                <p class="text-slate-400 text-sm sm:text-base mt-2">
+                    Select any two German models to contrast their suggested prices, pricing rationale, performance specs, pros, and cons.
+                </p>
+            </div>
+
+            <!-- Selectors -->
+            <div class="glass-panel rounded-2xl p-5 sm:p-6 mb-8 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+                <div>
+                    <label for="compare-a" class="block text-xs font-semibold uppercase tracking-wider text-electric-400 mb-2">Vehicle A</label>
+                    <select id="compare-a" class="w-full px-4 py-3 rounded-xl bg-navy-950 border border-sky-500/35 text-white text-sm font-medium focus:outline-none focus:border-electric-400"></select>
+                </div>
+                <div>
+                    <label for="compare-b" class="block text-xs font-semibold uppercase tracking-wider text-electric-400 mb-2">Vehicle B</label>
+                    <select id="compare-b" class="w-full px-4 py-3 rounded-xl bg-navy-950 border border-sky-500/35 text-white text-sm font-medium focus:outline-none focus:border-electric-400"></select>
+                </div>
+            </div>
+
+            <!-- Comparison Output -->
+            <div id="comparison-result" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer with "Created by Emmanuel" -->
+    <footer class="bg-navy-950 border-t border-sky-500/20 pt-12 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-sky-500/15">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-royal-500 to-electric-400 flex items-center justify-center">
+                        <i class="fa-solid fa-gauge-high text-white text-base"></i>
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-lg text-white">DEUTSCHE<span class="text-electric-400">MOTOREN</span></span>
+                        <p class="text-xs text-slate-400">Precision, Engineering & Automotive Market Guide</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-6 text-xs sm:text-sm text-slate-400">
+                    <a href="#brands" class="hover:text-electric-400 transition-colors">Manufacturers</a>
+                    <a href="#models" class="hover:text-electric-400 transition-colors">Models & Prices</a>
+                    <a href="#economics" class="hover:text-electric-400 transition-colors">Pricing Analysis</a>
+                    <a href="#compare" class="hover:text-electric-400 transition-colors">Comparison Tool</a>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+                <p class="text-xs text-slate-500">
+                    *Suggested prices reflect typical new USD MSRP ranges and market positioning. Maintenance & depreciation figures reflect global ownership trends.
+                </p>
+                <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-royal-600/15 border border-electric-400/30">
+                    <span class="w-2 h-2 rounded-full bg-electric-400 animate-pulse"></span>
+                    <span class="text-sm font-semibold text-white tracking-wide">Created by <span class="text-electric-400 font-bold">Emmanuel</span></span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Detailed Modal for Brand or Car Deep-Dive -->
+    <div id="detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/85 backdrop-blur-md">
+        <div class="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-3xl bg-navy-900 border border-electric-400/35 shadow-2xl shadow-sky-500/20 p-6 sm:p-8">
+            <button onclick="closeModal()" aria-label="Close modal" class="sticky top-0 float-right w-10 h-10 rounded-xl bg-navy-800 hover:bg-rose-600 text-slate-200 hover:text-white flex items-center justify-center transition-colors z-10">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <div id="modal-content">
+                <!-- Populated dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Comprehensive Dataset of German Manufacturers
+        const germanBrands = [
+            {
+                id: "bmw",
+                name: "BMW",
+                fullName: "Bayerische Motoren Werke AG",
+                founded: 1916,
+                hq: "Munich, Bavaria",
+                tagline: "The Ultimate Driving Machine",
+                priceRange: "$41,000 – $165,000+",
+                segment: "Luxury & Performance",
+                icon: "fa-compass",
+                whyPrice: "BMW prices reflect rear-wheel-drive chassis architectures, near 50:50 weight distribution, silky turbocharged inline-6 and V8 engines, and Motorsport (M Division) engineering heritage.",
+                pros: [
+                    "Class-leading steering sharpness and sporty handling across sedans and SUVs",
+                    "B58 inline-6 and ZF 8-speed automatic are widely praised for power and durability",
+                    "Intuitive iDrive infotainment and driver-focused cockpit ergonomics"
+                ],
+                cons: [
+                    "Stiffer suspension ride compared to Mercedes-Benz",
+                    "Expensive cooling system, gasket, and electronic repairs after warranty",
+                    "Polarizing modern exterior grille styling on recent models"
+                ]
+            },
+            {
+                id: "mercedes",
+                name: "Mercedes-Benz",
+                fullName: "Mercedes-Benz Group AG",
+                founded: 1926,
+                hq: "Stuttgart, Baden-Württemberg",
+                tagline: "The Best or Nothing",
+                priceRange: "$45,000 – $190,000+",
+                segment: "Executive Luxury",
+                icon: "fa-star",
+                whyPrice: "As the inventor of the automobile, Mercedes invests heavily in first-to-market safety tech, air-suspension ride isolation, ambient cabin opulence, and hand-built AMG engines.",
+                pros: [
+                    "Unmatched ride comfort, cabin serenity, and prestige",
+                    "Industry-leading active safety systems and MBUX interior ambiance",
+                    "Iconic heritage models like the S-Class and G-Wagon hold cultural status"
+                ],
+                cons: [
+                    "Complex air-suspension (Airmatic) and sensor networks are costly to repair",
+                    "High steep depreciation on non-AMG flagship sedans",
+                    "Heavy reliance on capacitive touch controls in newer cabins"
+                ]
+            },
+            {
+                id: "porsche",
+                name: "Porsche",
+                fullName: "Dr. Ing. h.c. F. Porsche AG",
+                founded: 1931,
+                hq: "Stuttgart, Baden-Württemberg",
+                tagline: "There Is No Substitute",
+                priceRange: "$63,000 – $240,000+",
+                segment: "Sports & Luxury Performance",
+                icon: "fa-flag-checkered",
+                whyPrice: "Porsche commands ultra-premium pricing due to motorsport-derived braking, PDK dual-clutch transmissions, bespoke build quality, and daily-drivable supercar reliability.",
+                pros: [
+                    "Gold-standard steering feel, chassis balance, and fade-free braking",
+                    "Exceptional resale value—among the lowest depreciation in the luxury world",
+                    "High mechanical reliability even under spirited track driving"
+                ],
+                cons: [
+                    "Notoriously expensive options list (paint, leather, and tech easily add $25k+)",
+                    "High routine service, tire, and ceramic brake replacement costs",
+                    "Rear seats and cargo space in 911/718 are strictly limited"
+                ]
+            },
+            {
+                id: "audi",
+                name: "Audi",
+                fullName: "AUDI AG (VW Group)",
+                founded: 1909,
+                hq: "Ingolstadt, Bavaria",
+                tagline: "Vorsprung durch Technik (Advancement through Technology)",
+                priceRange: "$39,000 – $150,000+",
+                segment: "Tech-Forward Luxury",
+                icon: "fa-ring",
+                whyPrice: "Audi's pricing stems from its legendary quattro all-wheel-drive hardware, Virtual Cockpit digital architecture, precision interior switchgear, and high-output RS estates.",
+                pros: [
+                    "Quattro AWD provides supreme all-weather confidence in rain and snow",
+                    "Clean, minimalist, and exceptionally well-built interior cabins",
+                    "RS wagons (like RS6 Avant) blend supercar pace with family practicality"
+                ],
+                cons: [
+                    "Front-heavy engine placement can cause slight understeer at the limit",
+                    "Carbon buildup on direct-injection engines and complex timing chains on older models",
+                    "Less playful rear-drive feel than BMW or Porsche"
+                ]
+            },
+            {
+                id: "volkswagen",
+                name: "Volkswagen",
+                fullName: "Volkswagen AG",
+                founded: 1937,
+                hq: "Wolfsburg, Lower Saxony",
+                tagline: "Das Auto (The People's Car)",
+                priceRange: "$24,000 – $56,000",
+                segment: "Everyday & Mainstream",
+                icon: "fa-car-side",
+                whyPrice: "VW bridges economy and premium engineering by sharing modular MQB/MEB platforms, solid door acoustics, and Autobahn stability with Audi at a much more accessible price.",
+                pros: [
+                    "Feels more solid, planted, and upscale at highway speeds than mainstream rivals",
+                    "Iconic hot hatches (Golf GTI / Golf R) offer unbeatable daily fun-per-dollar",
+                    "Refined, understated, timeless European styling"
+                ],
+                cons: [
+                    "Higher long-term maintenance costs than Toyota or Honda equivalents",
+                    "Touch-slider climate and steering controls on recent models drew criticism",
+                    "DSG dual-clutch transmissions require strict fluid service intervals"
+                ]
+            },
+            {
+                id: "opel",
+                name: "Opel",
+                fullName: "Opel Automobile GmbH",
+                founded: 1862,
+                hq: "Rüsselsheim am Main, Hesse",
+                tagline: "German Precision Made Accessible",
+                priceRange: "$23,000 – $48,000",
+                segment: "Mainstream & Compact",
+                icon: "fa-bolt",
+                whyPrice: "Opel focuses on high-volume European affordability, bringing German ergonomic seats (AGR-certified) and IntelliLux LED lighting to budget-conscious buyers.",
+                pros: [
+                    "Very affordable entry prices and low insurance/fuel running costs",
+                    "Orthopedic AGR seats and crisp 'Vizor' modern design language",
+                    "Practical hatchbacks and compact crossovers ideal for tight European cities"
+                ],
+                cons: [
+                    "Shares platforms/engines with Stellantis (Peugeot/Citroën), diluting pure German DNA",
+                    "Less powerful engine options and firmer budget interior plastics",
+                    "Not officially sold in North America (marketed as Vauxhall in the UK)"
+                ]
+            },
+            {
+                id: "maybach",
+                name: "Mercedes-Maybach",
+                fullName: "Mercedes-Maybach Ultra-Luxury Division",
+                founded: 1909,
+                hq: "Stuttgart, Baden-Württemberg",
+                tagline: "Ultimate Chauffeur-Driven Opulence",
+                priceRange: "$195,000 – $245,000+",
+                segment: "Ultra-Luxury Flagship",
+                icon: "fa-crown",
+                whyPrice: "Extended wheelbases, handcrafted Nappa leather, active road-noise cancellation, champagne flutes, and twin-turbo V12 engines make Maybach a private jet on wheels.",
+                pros: [
+                    "First-class reclining executive rear lounge seats with calf massage",
+                    "Whisper-quiet cabin isolation and E-Active Body Control suspension",
+                    "Effortless V12 torque and unmistakable two-tone prestige"
+                ],
+                cons: [
+                    "Massive depreciation in the first 3–5 years of ownership",
+                    "Enormous length makes city parking and tight garages challenging",
+                    "Astronomical out-of-warranty repair and insurance costs"
+                ]
+            },
+            {
+                id: "alpina",
+                name: "BMW Alpina",
+                fullName: "ALPINA Burkard Bovensiepen GmbH",
+                founded: 1965,
+                hq: "Buchloe, Bavaria",
+                tagline: "Connoisseur's High-Speed Grand Tourers",
+                priceRange: "$95,000 – $160,000+",
+                segment: "Bespoke Performance Luxury",
+                icon: "fa-award",
+                whyPrice: "Recognized as an official German manufacturer, Alpina hand-builds bespoke engines, custom adaptive suspension, and Lavalina leather interiors for effortless 200 mph cruising.",
+                pros: [
+                    "Combines M-car speed with S-Class ride comfort—no harsh track stiffness",
+                    "Ultra-low production numbers ensure exclusivity and collector appeal",
+                    "Signature multi-spoke wheels and subtle aerodynamic elegance"
+                ],
+                cons: [
+                    "Very high purchase price and limited dealer servicing expertise",
+                    "Bespoke Alpina body/engine parts carry long wait times and steep costs",
+                    "Understated looks may be mistaken for a standard BMW by non-enthusiasts"
+                ]
+            },
+            {
+                id: "smart",
+                name: "Smart",
+                fullName: "Smart Automobile Co.",
+                founded: 1994,
+                hq: "Böblingen, Baden-Württemberg",
+                tagline: "Urban Electric Mobility Reinvented",
+                priceRange: "$30,000 – $46,000",
+                segment: "Urban Electric & Compact",
+                icon: "fa-plug-circle-bolt",
+                whyPrice: "Originally engineered with Mercedes-Benz Tridion safety cells for micro-parking, modern Smart EVs (#1 and #3) pack Mercedes design with rapid electric powertrains.",
+                pros: [
+                    "Ultra-agile city maneuverability and surprisingly roomy modern EV cabins",
+                    "Mercedes-Benz exterior/interior styling flair at a compact price",
+                    "Brabus electric variants offer shocking 0–60 mph acceleration (3.7s)"
+                ],
+                cons: [
+                    "Limited highway range and cargo volume compared to larger crossovers",
+                    "Modern production shifted to China via Mercedes-Geely joint venture",
+                    "Limited brand recognition and availability outside Europe and Asia"
+                ]
+            }
+        ];
+
+        // Comprehensive Dataset of Iconic German Car Models
+        const germanModels = [
+            {
+                id: "porsche-911",
+                name: "Porsche 911 Carrera / GT3",
+                brand: "Porsche",
+                category: "Performance",
+                bodyStyle: "2+2 Rear-Engine Coupe",
+                price: "$120,100 – $241,000+",
+                priceNum: 120100,
+                powertrain: "3.0L Twin-Turbo Flat-6 / 4.0L NA Flat-6",
+                zeroToSixty: "2.7s – 3.9s",
+                drivetrain: "RWD / AWD",
+                whyPrice: "Sixty years of continuous rear-engine refinement, bespoke aluminum-steel body construction, race-derived PDK gearbox, and unmatched daily supercar durability justify every dollar.",
+                pros: [
+                    "Telepathic steering feel and iconic flat-six soundtrack",
+                    "Best resale value of almost any modern luxury or sports car",
+                    "Comfortable enough to commute daily yet built to survive hard track days"
+                ],
+                cons: [
+                    "Base models lack many features; options quickly add $25,000–$40,000",
+                    "Rear seats are strictly for small children or extra luggage",
+                    "High tire, brake, and specialized Porsche dealer maintenance costs"
+                ]
+            },
+            {
+                id: "bmw-m3",
+                name: "BMW M3 Competition",
+                brand: "BMW",
+                category: "Performance",
+                bodyStyle: "High-Performance Sports Sedan",
+                price: "$76,000 – $96,000",
+                priceNum: 76000,
+                powertrain: "3.0L M TwinPower Turbo Inline-6 (503–523 hp)",
+                zeroToSixty: "3.4s – 3.8s",
+                drivetrain: "RWD or M xDrive AWD",
+                whyPrice: "The M3 features extensive chassis bracing, wider fenders, forged wheels, track-ready cooling systems, and the bulletproof S58 engine capable of handling immense boost.",
+                pros: [
+                    "Blistering acceleration with selectable 4WD/2WD drift mode",
+                    "Practical 4-door sedan usability paired with supercar-humbling pace",
+                    "Available with a 6-speed manual transmission on the base M3"
+                ],
+                cons: [
+                    "Firm ride quality even in Comfort suspension mode",
+                    "Controversial oversized vertical kidney grille styling",
+                    "Consumables (performance tires, M brakes) wear quickly if driven hard"
+                ]
+            },
+            {
+                id: "mercedes-s-class",
+                name: "Mercedes-Benz S-Class (S500 / S580)",
+                brand: "Mercedes-Benz",
+                category: "Luxury",
+                bodyStyle: "Full-Size Executive Flagship Sedan",
+                price: "$117,750 – $145,000+",
+                priceNum: 117750,
+                powertrain: "3.0L I6 Turbo / 4.0L V8 Biturbo Mild-Hybrid",
+                zeroToSixty: "4.3s – 4.9s",
+                drivetrain: "4MATIC All-Wheel Drive",
+                whyPrice: "Historically the blueprint for future automotive tech—featuring predictive E-Active air suspension, rear-axle steering, acoustic laminated glass, and first-class lounge seating.",
+                pros: [
+                    "Benchmark whisper-quiet ride quality that floats over broken pavement",
+                    "Opulent interior with Burmester 4D audio and massaging seats",
+                    "Rear-wheel steering makes a massive limousine feel compact in tight turns"
+                ],
+                cons: [
+                    "Steep depreciation after 3–4 years on the used market",
+                    "Complex air struts and dozens of electronic modules are costly out of warranty",
+                    "Touchscreen-heavy cabin replaces traditional physical buttons"
+                ]
+            },
+            {
+                id: "audi-rs6",
+                name: "Audi RS6 Avant Performance",
+                brand: "Audi",
+                category: "Performance",
+                bodyStyle: "High-Performance Luxury Wagon",
+                price: "$126,800 – $142,000",
+                priceNum: 126800,
+                powertrain: "4.0L Twin-Turbo V8 (621 hp)",
+                zeroToSixty: "3.3s",
+                drivetrain: "quattro Permanent AWD",
+                whyPrice: "Low-volume Quattro GmbH production, flared widebody aluminum panels, carbon-ceramic brake options, and a 621-hp V8 packed into a practical family estate.",
+                pros: [
+                    "Ultimate one-car garage: hauls dogs, luggage, and supercar speed simultaneously",
+                    "Aggressive flared-fender road presence unmatched by SUVs",
+                    "Unstoppable all-weather traction via mechanical center differential"
+                ],
+                cons: [
+                    "Heavy curb weight (nearly 5,000 lbs) felt under hard cornering",
+                    "Thirsty V8 fuel economy (14–21 MPG)",
+                    "Expensive 22-inch tires and suspension servicing"
+                ]
+            },
+            {
+                id: "vw-golf-gti",
+                name: "Volkswagen Golf GTI / Golf R",
+                brand: "Volkswagen",
+                category: "Mainstream",
+                bodyStyle: "5-Door Compact Hot Hatchback",
+                price: "$32,400 – $46,800",
+                priceNum: 32400,
+                powertrain: "2.0L TSI Turbocharged Inline-4 (241–315 hp)",
+                zeroToSixty: "4.5s – 5.6s",
+                drivetrain: "FWD (GTI) / 4Motion AWD (Golf R)",
+                whyPrice: "Built on VW's sophisticated MQB Evo platform with an electronically controlled torque-sensing limited-slip differential, adaptive dampers, and Autobahn-grade build solidity.",
+                pros: [
+                    "Arguably the best all-around daily driver under $45,000",
+                    "Punchy EA888 turbo engine with huge tuning potential and great fuel economy",
+                    "Refined, grown-up interior with plaid heritage seats (GTI)"
+                ],
+                cons: [
+                    "Frustrating touch-capacitive steering wheel and unlit climate sliders (Mk8)",
+                    "More expensive to maintain than a Honda Civic Si or Mazda3",
+                    "Golf R approaches entry-level Audi S3 pricing"
+                ]
+            },
+            {
+                id: "mercedes-g-class",
+                name: "Mercedes-Benz G-Class (G550 / AMG G63)",
+                brand: "Mercedes-Benz",
+                category: "Luxury",
+                bodyStyle: "Body-on-Frame Luxury 4x4 SUV",
+                price: "$148,250 – $186,100+",
+                priceNum: 148250,
+                powertrain: "3.0L I6 Turbo / Handcrafted 4.0L V8 Biturbo",
+                zeroToSixty: "4.2s – 5.3s",
+                drivetrain: "Permanent 4WD + 3 Locking Differentials",
+                whyPrice: "Hand-assembled in Graz, Austria, featuring a heavy-duty ladder frame, three 100% locking differentials, bank-vault door latches, and immense celebrity status.",
+                pros: [
+                    "Extraordinary resale value—often sells near or above MSRP",
+                    "Genuine unstoppable off-road capability paired with S-Class luxury inside",
+                    "Timeless, unmistakable boxy silhouette"
+                ],
+                cons: [
+                    "Aerodynamics of a brick result in wind noise and poor fuel economy (13–16 MPG)",
+                    "High center of gravity limits high-speed cornering agility",
+                    "Extreme insurance and luxury tax costs"
+                ]
+            },
+            {
+                id: "porsche-taycan",
+                name: "Porsche Taycan",
+                brand: "Porsche",
+                category: "Electric",
+                bodyStyle: "4-Door Electric Sports Sedan / Cross Turismo",
+                price: "$99,400 – $209,000",
+                priceNum: 99400,
+                powertrain: "800-Volt Dual-Motor EV + 2-Speed Rear Gearbox",
+                zeroToSixty: "2.1s – 4.5s",
+                drivetrain: "RWD / Performance AWD",
+                whyPrice: "Uses an 800-volt electrical architecture for ultra-fast 320 kW charging, a unique 2-speed transmission for repeatable launches, and true Porsche chassis tuning.",
+                pros: [
+                    "Best-handling electric vehicle on the market—hides its battery weight brilliantly",
+                    "Blazing fast DC charging (10% to 80% in ~18 minutes)",
+                    "Stunning concept-car exterior design and Cross Turismo wagon versatility"
+                ],
+                cons: [
+                    "Heavy first-owner depreciation compared to gas-powered Porsches",
+                    "Tight rear legroom and smaller trunk than a Tesla Model S",
+                    "Expensive options and high out-of-warranty battery/electronics costs"
+                ]
+            },
+            {
+                id: "bmw-3-series",
+                name: "BMW 3 Series (330i / M340i)",
+                brand: "BMW",
+                category: "Luxury",
+                bodyStyle: "Compact Executive Sports Sedan",
+                price: "$45,500 – $61,000",
+                priceNum: 45500,
+                powertrain: "2.0L Turbo I4 / 3.0L B58 Mild-Hybrid Inline-6",
+                zeroToSixty: "4.1s – 5.6s",
+                drivetrain: "RWD / xDrive AWD",
+                whyPrice: "Balances athletic rear-wheel-drive proportions, crisp ZF 8-speed shifts, and premium interior build quality—setting the benchmark for executive sedans for 50 years.",
+                pros: [
+                    "M340i's B58 inline-6 offers near-M3 speed with 30+ MPG highway efficiency",
+                    "Sharp handling and composed high-speed highway manners",
+                    "Strong reliability ratings among modern European luxury cars"
+                ],
+                cons: [
+                    "Firm ride on run-flat tires over potholes",
+                    "Driver-assistance features require expensive add-on packages",
+                    "Less plush rear-seat space than a Honda Accord or Lexus ES"
+                ]
+            },
+            {
+                id: "audi-etron-gt",
+                name: "Audi e-tron GT / RS e-tron GT",
+                brand: "Audi",
+                category: "Electric",
+                bodyStyle: "Electric Grand Touring Fastback",
+                price: "$106,500 – $147,100",
+                priceNum: 106500,
+                powertrain: "800V Dual Synchronous Motors (523–637 hp)",
+                zeroToSixty: "3.1s – 3.9s",
+                drivetrain: "Electric quattro AWD",
+                whyPrice: "Shares its 800V platform and German Böllinger Höfe assembly line with the Porsche Taycan, clothed in one of Audi's most sculptural widebody designs.",
+                pros: [
+                    "Gorgeous, head-turning proportions and ultra-fast 800V charging",
+                    "Slightly softer, more comfortable grand-touring ride than the Taycan",
+                    "Retains physical climate buttons inside a high-tech cockpit"
+                ],
+                cons: [
+                    "Substantial depreciation on the pre-owned EV market",
+                    "Modest 249-mile EPA range compared to newer long-range EVs",
+                    "Low roofline restricts rear headroom for tall adults"
+                ]
+            },
+            {
+                id: "vw-id4",
+                name: "Volkswagen ID.4",
+                brand: "Volkswagen",
+                category: "Electric",
+                bodyStyle: "Compact Electric Family SUV",
+                price: "$39,735 – $54,000",
+                priceNum: 39735,
+                powertrain: "Single/Dual Motor MEB Electric Platform (201–335 hp)",
+                zeroToSixty: "5.4s – 7.3s",
+                drivetrain: "RWD / AWD",
+                whyPrice: "Engineered on VW's dedicated MEB electric platform to deliver quiet German ride isolation, tight turning circles, and family cargo space at a mainstream price.",
+                pros: [
+                    "Comfortable, quiet highway ride with solid German build feel",
+                    "Impressively tight turning radius on RWD models for easy parking",
+                    "Spacious cabin and generous cargo room for families"
+                ],
+                cons: [
+                    "Infotainment software and capacitive window switches feel clunky",
+                    "Slower DC fast-charging speeds than Hyundai Ioniq 5 or Kia EV6",
+                    "Conservative acceleration on base single-motor trims"
+                ]
+            },
+            {
+                id: "maybach-s680",
+                name: "Mercedes-Maybach S680",
+                brand: "Mercedes-Maybach",
+                category: "Luxury",
+                bodyStyle: "Ultra-Luxury V12 Chauffeured Limousine",
+                price: "$234,300 – $265,000+",
+                priceNum: 234300,
+                powertrain: "6.0L Handcrafted Twin-Turbo V12 (621 hp)",
+                zeroToSixty: "4.4s",
+                drivetrain: "4MATIC All-Wheel Drive",
+                whyPrice: "One of the last surviving V12 sedans in the world, featuring a stretched wheelbase, active road-noise cancellation, motorized rear doors, and bespoke Nappa leather.",
+                pros: [
+                    "Whisper-smooth V12 power delivery with zero vibration",
+                    "Private-jet rear cabin with folding tables, champagne cooler, and leg rests",
+                    "Costs significantly less than a Rolls-Royce Ghost with superior tech"
+                ],
+                cons: [
+                    "Massive depreciation and high V12 fuel/maintenance expenses",
+                    "Requires a large garage and careful maneuvering in urban areas",
+                    "Two-tone paint option alone costs over $14,000"
+                ]
+            },
+            {
+                id: "opel-astra",
+                name: "Opel Astra (L Generation)",
+                brand: "Opel",
+                category: "Mainstream",
+                bodyStyle: "Compact Family Hatchback / Sports Tourer",
+                price: "$27,500 – $41,000",
+                priceNum: 27500,
+                powertrain: "1.2L Turbo / Plug-in Hybrid / Astra Electric",
+                zeroToSixty: "7.5s – 9.7s",
+                drivetrain: "Front-Wheel Drive",
+                whyPrice: "Designed and engineered in Rüsselsheim to offer German Autobahn poise, IntelliLux Pixel LED headlights, and orthopedic AGR seats at a working-class price.",
+                pros: [
+                    "Class-leading ergonomic AGR front seats for long-distance comfort",
+                    "Sharp, modern Opel Vizor styling and dual-screen Pure Panel cockpit",
+                    "Low fuel consumption and affordable European servicing"
+                ],
+                cons: [
+                    "Modest engine horsepower compared to VW Golf or BMW 1 Series",
+                    "Harder lower-cabin plastics reflect its budget-friendly positioning",
+                    "Unavailable in North American markets"
+                ]
+            },
+            {
+                id: "alpina-b5",
+                name: "BMW Alpina B5 GT / B8 Gran Coupe",
+                brand: "BMW Alpina",
+                category: "Performance",
+                bodyStyle: "Bespoke High-Speed Grand Tourer",
+                price: "$149,000 – $165,000",
+                priceNum: 149000,
+                powertrain: "4.4L Bi-Turbo V8 (612–634 hp)",
+                zeroToSixty: "3.3s",
+                drivetrain: "xDrive All-Wheel Drive",
+                whyPrice: "Hand-finished in Buchloe with bespoke turbochargers, custom cooling, Alpina Classic forged wheels, and a 205 mph top speed without sacrificing plush ride quality.",
+                pros: [
+                    "Effortless 200+ mph Autobahn cruising without harsh M-car suspension stiffness",
+                    "Rare collector appeal with individually numbered production plaques",
+                    "Subtle, understated luxury aesthetic"
+                ],
+                cons: [
+                    "Bespoke front splitters, exhausts, and engine parts are expensive to replace",
+                    "Steep initial price tag compared to a standard BMW M550i",
+                    "Limited brand recognition among casual observers"
+                ]
+            },
+            {
+                id: "smart-brabus",
+                name: "Smart #1 Brabus",
+                brand: "Smart",
+                category: "Electric",
+                bodyStyle: "Subcompact Performance Electric Crossover",
+                price: "$42,000 – $46,500",
+                priceNum: 42000,
+                powertrain: "Dual-Motor AWD Electric (422 hp)",
+                zeroToSixty: "3.7s",
+                drivetrain: "All-Wheel Drive",
+                whyPrice: "Combines Mercedes-Benz exterior/interior design with Brabus dual-motor performance tuning, delivering sports-car acceleration in a city-friendly footprint.",
+                pros: [
+                    "Shockingly quick 3.7-second 0–60 mph launch at a compact EV price",
+                    "Upscale Mercedes-inspired cabin with panoramic roof and Beats audio",
+                    "Easy to park and maneuver in dense city streets"
+                ],
+                cons: [
+                    "Modest ~248-mile WLTP range when using the Brabus performance mode",
+                    "Small trunk space for family road trips",
+                    "Chassis tuning prioritizes comfort over sharp track cornering"
+                ]
+            },
+            {
+                id: "bmw-x5",
+                name: "BMW X5 (xDrive40i / M60i)",
+                brand: "BMW",
+                category: "Luxury",
+                bodyStyle: "Mid-Size Luxury Sports Activity Vehicle",
+                price: "$66,300 – $90,000",
+                priceNum: 66300,
+                powertrain: "3.0L Inline-6 Mild-Hybrid / 4.4L V8",
+                zeroToSixty: "4.1s – 5.3s",
+                drivetrain: "xDrive All-Wheel Drive",
+                whyPrice: "Invented the sporty luxury SUV segment; built in Spartanburg with double-wishbone front suspension, split tailgate practicality, and class-leading powertrain refinement.",
+                pros: [
+                    "Drives like a raised sports sedan rather than a lumbering truck",
+                    "Signature power split tailgate is hugely practical for loading cargo",
+                    "Smooth, reliable B58 inline-6 engine with 375 horsepower"
+                ],
+                cons: [
+                    "Optional 3rd-row seating is cramped and rarely available",
+                    "Air suspension and V8 trims increase long-term maintenance bills",
+                    "Large 21/22-inch tires are pricey to replace"
+                ]
+            }
+        ];
+
+        // State Management
+        let currentCategory = "All";
+        let currentBrand = "All";
+        let currentSearch = "";
+
+        // Initialize UI on Load
+        document.addEventListener("DOMContentLoaded", () => {
+            renderBrands();
+            populateDropdowns();
+            renderModels();
+            setupEventListeners();
+            renderComparison();
+        });
+
+        // Render Manufacturer Cards
+        function renderBrands() {
+            const container = document.getElementById("brands-grid");
+            container.innerHTML = germanBrands.map(brand => `
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between cursor-pointer group" onclick="openBrandModal('${brand.id}')">
+                    <div>
+                        <div class="flex items-start justify-between gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-royal-600/40 to-electric-500/20 border border-electric-400/30 flex items-center justify-center text-electric-400 text-xl group-hover:scale-110 transition-transform">
+                                <i class="fa-solid ${brand.icon}"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full text-[11px] font-semibold bg-sky-500/15 text-sky-300 border border-sky-400/25">
+                                Est. ${brand.founded}
+                            </span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-white group-hover:text-electric-400 transition-colors">${brand.name}</h3>
+                        <p class="text-xs text-slate-400 mb-3">${brand.hq} • ${brand.segment}</p>
+                        
+                        <div class="p-3 rounded-xl bg-navy-950/75 border border-sky-500/15 mb-4">
+                            <p class="text-[11px] uppercase tracking-wider text-sky-300/75 font-semibold">Typical Price Range</p>
+                            <p class="text-base font-bold text-electric-400 mt-0.5">${brand.priceRange}</p>
+                        </div>
+
+                        <p class="text-xs sm:text-sm text-slate-300 line-clamp-3 leading-relaxed mb-4">
+                            <strong class="text-white">Why this price:</strong> ${brand.whyPrice}
+                        </p>
+                    </div>
+
+                    <div class="pt-4 border-t border-sky-500/15 flex items-center justify-between text-xs font-semibold text-electric-400">
+                        <span>View Brand Pros, Cons & Models</span>
+                        <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        // Populate Brand Filter & Comparison Selectors
+        function populateDropdowns() {
+            const brandSelect = document.getElementById("brand-select");
+            germanBrands.forEach(b => {
+                const opt = document.createElement("option");
+                opt.value = b.name;
+                opt.textContent = b.name;
+                brandSelect.appendChild(opt);
+            });
+
+            const compA = document.getElementById("compare-a");
+            const compB = document.getElementById("compare-b");
+            germanModels.forEach((m, idx) => {
+                const optA = new Option(`${m.brand} — ${m.name} (${m.price.split("–")[0].trim()})`, m.id);
+                const optB = new Option(`${m.brand} — ${m.name} (${m.price.split("–")[0].trim()})`, m.id);
+                compA.add(optA);
+                compB.add(optB);
+            });
+            // Default comparison: BMW M3 vs Porsche 911
+            compA.value = "bmw-m3";
+            compB.value = "porsche-911";
+        }
+
+        // Render Filtered Model Cards
+        function renderModels() {
+            const container = document.getElementById("models-grid");
+            const countLabel = document.getElementById("results-count");
+
+            const filtered = germanModels.filter(m => {
+                const matchesCat = currentCategory === "All" || m.category === currentCategory;
+                const matchesBrand = currentBrand === "All" || m.brand === currentBrand;
+                const q = currentSearch.toLowerCase().trim();
+                const matchesSearch = !q || 
+                    m.name.toLowerCase().includes(q) || 
+                    m.brand.toLowerCase().includes(q) || 
+                    m.bodyStyle.toLowerCase().includes(q) ||
+                    m.powertrain.toLowerCase().includes(q);
+                return matchesCat && matchesBrand && matchesSearch;
+            });
+
+            countLabel.textContent = `Showing ${filtered.length} of ${germanModels.length} German models`;
+
+            if (filtered.length === 0) {
+                container.innerHTML = `
+                    <div class="col-span-full glass-panel rounded-2xl p-10 text-center">
+                        <i class="fa-solid fa-car-burst text-3xl text-electric-400 mb-3"></i>
+                        <h3 class="font-display text-xl font-bold text-white">No matching German cars found</h3>
+                        <p class="text-sm text-slate-400 mt-1 mb-4">Try adjusting your category filter, brand selection, or search keywords.</p>
+                        <button onclick="resetFilters()" class="px-5 py-2.5 rounded-xl bg-electric-500 text-white text-sm font-semibold">Reset All Filters</button>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = filtered.map(model => `
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between cursor-pointer group" onclick="openModelModal('${model.id}')">
+                    <div>
+                        <!-- Top Badges -->
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-royal-600/40 text-electric-400 border border-electric-400/30">
+                                ${model.brand}
+                            </span>
+                            <span class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-navy-950 text-sky-200 border border-sky-500/20">
+                                ${model.category}
+                            </span>
+                        </div>
+
+                        <h3 class="font-display text-xl font-bold text-white group-hover:text-electric-400 transition-colors">${model.name}</h3>
+                        <p class="text-xs text-slate-400 mt-0.5 mb-4">${model.bodyStyle}</p>
+
+                        <!-- Price Box -->
+                        <div class="p-3.5 rounded-xl bg-navy-950/85 border border-sky-500/20 mb-4">
+                            <div class="flex items-center justify-between">
+                                <span class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">Suggested Price</span>
+                                <span class="text-xs text-sky-300 font-medium">0–60: ${model.zeroToSixty}</span>
+                            </div>
+                            <p class="font-display text-lg font-extrabold text-electric-400 mt-0.5">${model.price}</p>
+                        </div>
+
+                        <!-- Why This Price Snippet -->
+                        <div class="mb-4">
+                            <p class="text-xs font-bold uppercase tracking-wider text-sky-300 mb-1">
+                                <i class="fa-solid fa-tag mr-1 text-electric-400"></i> Why This Price?
+                            </p>
+                            <p class="text-xs sm:text-sm text-slate-300 line-clamp-3 leading-relaxed">
+                                ${model.whyPrice}
+                            </p>
+                        </div>
+
+                        <!-- Quick Pros & Cons Preview -->
+                        <div class="space-y-2 pt-3 border-t border-sky-500/15 text-xs">
+                            <div class="flex items-start gap-2 text-emerald-300">
+                                <i class="fa-solid fa-plus-circle mt-0.5 shrink-0"></i>
+                                <span class="line-clamp-1">${model.pros[0]}</span>
+                            </div>
+                            <div class="flex items-start gap-2 text-rose-300">
+                                <i class="fa-solid fa-minus-circle mt-0.5 shrink-0"></i>
+                                <span class="line-clamp-1">${model.cons[0]}</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-5 pt-3 border-t border-sky-500/15 flex items-center justify-between text-xs font-semibold text-electric-400">
+                        <span>Full Specs, All Pros & Cons</span>
+                        <i class="fa-solid fa-up-right-from-square group-hover:translate-x-0.5 transition-transform"></i>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        // Event Listeners for Filters & Comparison
+        function setupEventListeners() {
+            document.querySelectorAll(".cat-btn").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    document.querySelectorAll(".cat-btn").forEach(b => {
+                        b.classList.remove("bg-electric-500", "text-white", "shadow-md", "shadow-sky-500/25");
+                        b.classList.add("bg-navy-800/90", "text-slate-300");
+                    });
+                    btn.classList.remove("bg-navy-800/90", "text-slate-300");
+                    btn.classList.add("bg-electric-500", "text-white", "shadow-md", "shadow-sky-500/25");
+                    currentCategory = btn.dataset.cat;
+                    renderModels();
+                });
+            });
+
+            document.getElementById("brand-select").addEventListener("change", (e) => {
+                currentBrand = e.target.value;
+                renderModels();
+            });
+
+            document.getElementById("model-search").addEventListener("input", (e) => {
+                currentSearch = e.target.value;
+                renderModels();
+            });
+
+            document.getElementById("compare-a").addEventListener("change", renderComparison);
+            document.getElementById("compare-b").addEventListener("change", renderComparison);
+
+            // Close modal on outside click or Escape key
+            document.getElementById("detail-modal").addEventListener("click", (e) => {
+                if (e.target.id === "detail-modal") closeModal();
+            });
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "Escape") closeModal();
+            });
+        }
+
+        function resetFilters() {
+            currentCategory = "All";
+            currentBrand = "All";
+            currentSearch = "";
+            document.getElementById("brand-select").value = "All";
+            document.getElementById("model-search").value = "";
+            document.querySelectorAll(".cat-btn").forEach(b => {
+                b.classList.remove("bg-electric-500", "text-white", "shadow-md", "shadow-sky-500/25");
+                b.classList.add("bg-navy-800/90", "text-slate-300");
+                if (b.dataset.cat === "All") {
+                    b.classList.remove("bg-navy-800/90", "text-slate-300");
+                    b.classList.add("bg-electric-500", "text-white", "shadow-md", "shadow-sky-500/25");
+                }
+            });
+            renderModels();
+        }
+
+        function filterByBrandFromModal(brandName) {
+            closeModal();
+            currentBrand = brandName;
+            document.getElementById("brand-select").value = brandName;
+            renderModels();
+            document.getElementById("models").scrollIntoView({ behavior: "smooth" });
+        }
+
+        // Open Detailed Modal for a Manufacturer
+        function openBrandModal(brandId) {
+            const brand = germanBrands.find(b => b.id === brandId);
+            if (!brand) return;
+
+            const modal = document.getElementById("detail-modal");
+            const content = document.getElementById("modal-content");
+
+            content.innerHTML = `
+                <div class="pr-8">
+                    <span class="px-3 py-1 rounded-full text-xs font-bold bg-royal-600/40 text-electric-400 border border-electric-400/30">
+                        ${brand.segment} • Est. ${brand.founded}
+                    </span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white mt-3">${brand.name}</h2>
+                    <p class="text-sm text-sky-300">${brand.fullName} • ${brand.hq}</p>
+                    <p class="text-xs italic text-slate-400 mt-1">"${brand.tagline}"</p>
+                </div>
+
+                <div class="mt-6 p-4 sm:p-5 rounded-2xl bg-navy-950 border border-sky-500/25">
+                    <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Suggested Brand Price Range</p>
+                    <p class="font-display text-2xl font-extrabold text-electric-400 mt-1">${brand.priceRange}</p>
+                    <div class="mt-3 pt-3 border-t border-sky-500/15">
+                        <p class="text-xs font-bold uppercase tracking-wider text-sky-300 mb-1">Why Are ${brand.name} Cars Priced Here?</p>
+                        <p class="text-sm text-slate-200 leading-relaxed">${brand.whyPrice}</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-6">
+                    <div class="p-5 rounded-2xl bg-emerald-950/25 border border-emerald-500/25">
+                        <h4 class="font-display font-bold text-emerald-400 text-base mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check"></i> Key Advantages
+                        </h4>
+                        <ul class="space-y-2.5 text-sm text-slate-200">
+                            ${brand.pros.map(p => `<li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">•</span><span>${p}</span></li>`).join("")}
+                        </ul>
+                    </div>
+
+                    <div class="p-5 rounded-2xl bg-rose-950/25 border border-rose-500/25">
+                        <h4 class="font-display font-bold text-rose-400 text-base mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-circle-xmark"></i> Key Disadvantages
+                        </h4>
+                        <ul class="space-y-2.5 text-sm text-slate-200">
+                            ${brand.cons.map(c => `<li class="flex items-start gap-2"><span class="text-rose-400 font-bold">•</span><span>${c}</span></li>`).join("")}
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mt-6 flex flex-wrap justify-end gap-3">
+                    <button onclick="filterByBrandFromModal('${brand.name}')" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-royal-600 to-electric-500 hover:from-royal-500 hover:to-electric-400 text-white text-sm font-semibold shadow-lg shadow-sky-500/25 transition-all">
+                        Filter Models by ${brand.name} <i class="fa-solid fa-arrow-right ml-1.5"></i>
+                    </button>
+                </div>
+            `;
+
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        // Open Detailed Modal for a Specific Model
+        function openModelModal(modelId) {
+            const model = germanModels.find(m => m.id === modelId);
+            if (!model) return;
+
+            const modal = document.getElementById("detail-modal");
+            const content = document.getElementById("modal-content");
+
+            content.innerHTML = `
+                <div class="pr-8">
+                    <div class="flex flex-wrap items-center gap-2 mb-2">
+                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-royal-600/40 text-electric-400 border border-electric-400/30">${model.brand}</span>
+                        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-navy-800 text-sky-200 border border-sky-500/20">${model.category}</span>
+                    </div>
+                    <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white">${model.name}</h2>
+                    <p class="text-sm text-slate-400 mt-1">${model.bodyStyle}</p>
+                </div>
+
+                <!-- Specs Strip -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-5">
+                    <div class="p-3.5 rounded-xl bg-navy-950/90 border border-sky-500/20">
+                        <p class="text-[11px] uppercase text-slate-400 font-semibold">Powertrain</p>
+                        <p class="text-xs sm:text-sm font-bold text-white mt-1">${model.powertrain}</p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-navy-950/90 border border-sky-500/20">
+                        <p class="text-[11px] uppercase text-slate-400 font-semibold">0–60 MPH Acceleration</p>
+                        <p class="text-xs sm:text-sm font-bold text-electric-400 mt-1">${model.zeroToSixty}</p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-navy-950/90 border border-sky-500/20">
+                        <p class="text-[11px] uppercase text-slate-400 font-semibold">Drivetrain</p>
+                        <p class="text-xs sm:text-sm font-bold text-white mt-1">${model.drivetrain}</p>
+                    </div>
+                </div>
+
+                <!-- Price & Why Breakdown -->
+                <div class="mt-5 p-5 rounded-2xl bg-gradient-to-r from-navy-950 to-navy-800/80 border border-electric-400/30">
+                    <p class="text-xs uppercase tracking-wider text-sky-300 font-semibold">Suggested Price Range</p>
+                    <p class="font-display text-2xl sm:text-3xl font-extrabold text-electric-400 mt-0.5">${model.price}</p>
+                    <div class="mt-3 pt-3 border-t border-sky-500/20">
+                        <p class="text-xs font-bold uppercase tracking-wider text-white mb-1">
+                            <i class="fa-solid fa-lightbulb text-electric-400 mr-1.5"></i> Why Does It Cost This Much?
+                        </p>
+                        <p class="text-sm text-slate-200 leading-relaxed">${model.whyPrice}</p>
+                    </div>
+                </div>
+
+                <!-- Pros & Cons -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-5">
+                    <div class="p-5 rounded-2xl bg-emerald-950/25 border border-emerald-500/25">
+                        <h4 class="font-display font-bold text-emerald-400 text-base mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-thumbs-up"></i> Advantages
+                        </h4>
+                        <ul class="space-y-2.5 text-sm text-slate-200">
+                            ${model.pros.map(p => `<li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span>${p}</span></li>`).join("")}
+                        </ul>
+                    </div>
+
+                    <div class="p-5 rounded-2xl bg-rose-950/25 border border-rose-500/25">
+                        <h4 class="font-display font-bold text-rose-400 text-base mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-thumbs-down"></i> Disadvantages
+                        </h4>
+                        <ul class="space-y-2.5 text-sm text-slate-200">
+                            ${model.cons.map(c => `<li class="flex items-start gap-2"><span class="text-rose-400 font-bold">✕</span><span>${c}</span></li>`).join("")}
+                        </ul>
+                    </div>
+                </div>
+            `;
+
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeModal() {
+            const modal = document.getElementById("detail-modal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        // Render Head-to-Head Comparison
+        function renderComparison() {
+            const idA = document.getElementById("compare-a").value;
+            const idB = document.getElementById("compare-b").value;
+            const carA = germanModels.find(m => m.id === idA) || germanModels[0];
+            const carB = germanModels.find(m => m.id === idB) || germanModels[1];
+
+            const container = document.getElementById("comparison-result");
+            container.innerHTML = [carA, carB].map((car, index) => `
+                <div class="glass-card rounded-3xl p-6 sm:p-7 border-t-4 ${index === 0 ? 'border-t-electric-400' : 'border-t-royal-500'}">
+                    <div class="flex items-center justify-between gap-2 mb-2">
+                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-royal-600/40 text-electric-400">${car.brand}</span>
+                        <span class="text-xs text-slate-400">${car.category}</span>
+                    </div>
+                    <h3 class="font-display text-2xl font-bold text-white">${car.name}</h3>
+                    <p class="text-xs text-slate-400 mb-5">${car.bodyStyle}</p>
+
+                    <div class="p-4 rounded-2xl bg-navy-950/90 border border-sky-500/20 mb-5">
+                        <p class="text-xs text-slate-400 uppercase font-semibold">Suggested Price</p>
+                        <p class="font-display text-2xl font-extrabold text-electric-400 mt-0.5">${car.price}</p>
+                        <p class="text-xs text-slate-300 mt-2 leading-relaxed"><strong class="text-white">Why:</strong> ${car.whyPrice}</p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3 mb-5 text-xs">
+                        <div class="p-3 rounded-xl bg-navy-950/60 border border-sky-500/15">
+                            <span class="text-slate-400 block">0–60 MPH</span>
+                            <span class="text-white font-bold text-sm mt-0.5 block">${car.zeroToSixty}</span>
+                        </div>
+                        <div class="p-3 rounded-xl bg-navy-950/60 border border-sky-500/15">
+                            <span class="text-slate-400 block">Drivetrain</span>
+                            <span class="text-white font-bold text-sm mt-0.5 block">${car.drivetrain}</span>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-emerald-400 mb-2">Advantages</h4>
+                            <ul class="space-y-1.5 text-xs sm:text-sm text-slate-200">
+                                ${car.pros.map(p => `<li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>${p}</span></li>`).join("")}
+                            </ul>
+                        </div>
+                        <div class="pt-3 border-t border-sky-500/15">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-rose-400 mb-2">Disadvantages</h4>
+                            <ul class="space-y-1.5 text-xs sm:text-sm text-slate-200">
+                                ${car.cons.map(c => `<li class="flex items-start gap-2"><span class="text-rose-400">✕</span><span>${c}</span></li>`).join("")}
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            `).join("");
+        }
+    </script>
+</body>
+</html>
